@@ -1,5 +1,6 @@
-<img width="936" height="1079" alt="Screenshot 2026-12-13 112857" src="https://github.com/user-attachments/assets/d53b72d4-6e46-4925-a17d-5fb3ba2f6630" />
 # Audio to MIDI
+
+<img width="936" height="1079" alt="Screenshot 2026-12-13 112857" src="https://github.com/user-attachments/assets/d53b72d4-6e46-4925-a17d-5fb3ba2f6630" />
 
 An amplitude-based audio-to-MIDI converter. It analyzes each FFT frame
 independently and maps every frequency bin above the velocity cutoff to its
